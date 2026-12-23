@@ -280,22 +280,6 @@
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
       "bib": {
-        "title": "物理中的生成式人工智能（Generative AI Meets Physics）",
-        "pub_year": "2026",
-        "citation": "计算机研究与发展(Journal of Computer Research and Development), 2026"
-      },
-      "filled": false,
-      "author_pub_id": "e5ng8m0AAAAJ:rO6llkc54NcC",
-      "num_citations": null,
-      "citedby_url": "",
-      "cites_id": [
-        ""
-      ]
-    },
-    {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
         "title": "Inferring Nuclear Radial Parameters from Initial-State Information in Heavy-Ion Collisions Using Deep Neural Networks",
         "pub_year": "2026",
         "citation": "arXiv preprint arXiv:2610.34072, 2026"
@@ -334,6 +318,22 @@
       },
       "filled": false,
       "author_pub_id": "e5ng8m0AAAAJ:g5m5HwL7SMYC",
+      "num_citations": null,
+      "citedby_url": "",
+      "cites_id": [
+        ""
+      ]
+    },
+    {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Uncertainty-Aware Post-Onset Accident Diagnosis: An Audited Within-Cohort Benchmark on NPPAD",
+        "pub_year": "2026",
+        "citation": "Applied Sciences 16 (19), 9622, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "e5ng8m0AAAAJ:M05iB0D1s5AC",
       "num_citations": null,
       "citedby_url": "",
       "cites_id": [
